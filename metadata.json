@@ -1,0 +1,6 @@
+{
+  "name": "Cartesian.ai",
+  "description": "Cartesian.ai - Intelligent graphing calculator with real-time Cartesian plane plotting, live math notation formatting, Gemini AI explanations, handwriting recognition, and offline notebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
